@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 40px;
+            padding-top: 60px;
+            padding-left: 60px;
+            padding-right: 60px;
+            border-top: 10px solid #F6AD55;
+        }
+        .header {
+            grid-column: 1 / 13;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            color: #F6AD55;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .accent-text {
+            color: #ED8936;
+        }
+        .chart-section {
+            grid-column: 1 / 8;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .chart-container {
+            height: 400px;
+            background-color: #2D3748;
+            border: 1px solid #4A5568;
+            padding: 20px;
+        }
+        .insights-section {
+            grid-column: 8 / 13;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .metric-card {
+            background-color: #2D3748;
+            padding: 25px;
+            border-left: 5px solid #ED8936;
+            text-align: center;
+        }
+        .metric-value {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 48px;
+            color: #F6AD55;
+            margin-bottom: 5px;
+        }
+        .metric-label {
+            font-size: 18px;
+            color: #E2E8F0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .insight-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+        .insight-list li {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 12px;
+        }
+        .insight-list li::before {
+            content: "•";
+            color: #ED8936;
+            font-weight: bold;
+        }
+        .strategic-note {
+            margin-top: auto;
+            background-color: #ED8936;
+            color: #1A202C;
+            padding: 20px;
+            font-weight: 700;
+            font-size: 18px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1>Predictive Power: <span class="accent-text">85.6% Accuracy</span> in Churn Detection</h1>
+        </div>
+
+        <div class="chart-section">
+            <div class="chart-container">
+                <canvas id="importanceChart"></canvas>
+            </div>
+            <p style="font-size: 14px; color: #A0AEC0; font-style: italic;">Model: Logistic Regression trained on 350,000+ customer records.</p>
+        </div>
+
+        <div class="insights-section">
+            <div class="metric-card">
+                <div class="metric-value">85.6%</div>
+                <div class="metric-label">Prediction Accuracy</div>
+            </div>
+
+            <ul class="insight-list">
+                <li><strong>The Model:</strong> High-performance Logistic Regression identifying potential churners with precision.</li>
+                <li><strong>The Value:</strong> Focuses retention resources on customers most likely to leave, maximizing ROI.</li>
+                <li><strong>The Result:</strong> A data-backed foundation for proactive customer success and targeted marketing.</li>
+            </ul>
+
+            <div class="strategic-note">
+                <i class="fas fa-brain" style="margin-right: 10px;"></i>
+                Anticipating the exit before it happens.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('importanceChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Support Calls', 'Payment Delay', 'Total Spend', 'Last Interaction', 'Tenure'],
+                datasets: [{
+                    label: 'Feature Importance',
+                    data: [0.85, 0.72, 0.65, 0.48, 0.35],
+                    backgroundColor: '#F6AD55',
+                    borderColor: '#ED8936',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    title: {
+                        display: true,
+                        text: 'Top Predictors of Customer Churn',
+                        font: { size: 18, family: 'Montserrat' },
+                        color: '#F6AD55',
+                        padding: 20
+                    }
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        grid: { color: '#4A5568' },
+                        ticks: { color: '#E2E8F0' }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { color: '#E2E8F0', font: { weight: '600' } }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

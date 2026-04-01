@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 80px;
+            padding-left: 80px;
+            padding-right: 80px;
+            border-top: 10px solid #F6AD55;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 48px;
+            color: #F6AD55;
+            text-align: center;
+            margin-bottom: 60px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .steps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .step-item {
+            background-color: #2D3748;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-bottom: 5px solid #ED8936;
+        }
+        .step-icon {
+            color: #F6AD55;
+            font-size: 32px;
+            width: 50px;
+            text-align: center;
+        }
+        .step-text {
+            font-size: 20px;
+            line-height: 1.4;
+            font-weight: 600;
+            color: #F6AD55;
+        }
+        .step-text span {
+            display: block;
+            font-size: 16px;
+            font-weight: 400;
+            color: #E2E8F0;
+            margin-top: 5px;
+        }
+        .closing-statement {
+            margin-top: 60px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 28px;
+            color: #ED8936;
+            text-align: center;
+            font-style: italic;
+            border-top: 1px solid #2D3748;
+            padding-top: 30px;
+            width: 100%;
+            max-width: 800px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h1>Data-Driven Diagnosis: Uncovering the "Why"</h1>
+        
+        <div class="steps-grid">
+            <div class="step-item">
+                <div class="step-icon"><i class="fas fa-stream"></i></div>
+                <div class="step-text">The Pipeline<span>A robust Python-based analysis of 440,000+ customer records.</span></div>
+            </div>
+            <div class="step-item">
+                <div class="step-icon"><i class="fas fa-key"></i></div>
+                <div class="step-text">Key Drivers<span>Support calls, payment delays, and total spend are critical predictors.</span></div>
+            </div>
+            <div class="step-item">
+                <div class="step-icon"><i class="fas fa-lightbulb"></i></div>
+                <div class="step-text">The Insight<span>Churn isn't random; it's a sequence of behavioral signals.</span></div>
+            </div>
+            <div class="step-item">
+                <div class="step-icon"><i class="fas fa-crosshairs"></i></div>
+                <div class="step-text">The Advantage<span>Quantifying these signals pinpoints high-risk segments before they leave.</span></div>
+            </div>
+        </div>
+        
+        <div class="closing-statement">
+            "Precision analytics turns raw data into a predictive shield against churn."
+        </div>
+    </div>
+</body>
+</html>

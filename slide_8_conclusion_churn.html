@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 80px;
+            padding-left: 80px;
+            padding-right: 80px;
+            border-top: 10px solid #F6AD55;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 48px;
+            color: #F6AD55;
+            text-align: center;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .roadmap {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .roadmap-item {
+            background-color: #2D3748;
+            padding: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            border-top: 5px solid #ED8936;
+        }
+        .roadmap-icon {
+            font-size: 32px;
+            color: #F6AD55;
+            width: 50px;
+            text-align: center;
+            padding-top: 5px;
+        }
+        .roadmap-text {
+            font-size: 20px;
+            line-height: 1.4;
+            font-weight: 600;
+            color: #F6AD55;
+        }
+        .roadmap-text span {
+            display: block;
+            font-size: 16px;
+            font-weight: 400;
+            color: #E2E8F0;
+            margin-top: 8px;
+        }
+        .cta-box {
+            margin-top: 60px;
+            background-color: #ED8936;
+            color: #1A202C;
+            padding: 25px 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h1>Safeguarding the Future with Data</h1>
+        
+        <div class="roadmap">
+            <div class="roadmap-item">
+                <div class="roadmap-icon"><i class="fas fa-sync-alt"></i></div>
+                <div class="roadmap-text">Integrate Models<span>Embed predictive churn models directly into your CRM and customer success workflows.</span></div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-icon"><i class="fas fa-robot"></i></div>
+                <div class="roadmap-text">Automate Outreach<span>Deploy risk-triggered automated check-ins to address friction points in real-time.</span></div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-icon"><i class="fas fa-users-cog"></i></div>
+                <div class="roadmap-text">Foster Culture<span>Transition from reactive support to a proactive, data-driven customer success mindset.</span></div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-icon"><i class="fas fa-chart-pie"></i></div>
+                <div class="roadmap-text">Iterate & Scale<span>Continuously refine models with new data to maintain high predictive accuracy.</span></div>
+            </div>
+        </div>
+        
+        <div class="cta-box">
+            Let's turn your data into your most powerful retention tool.
+        </div>
+    </div>
+</body>
+</html>

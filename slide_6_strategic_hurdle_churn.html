@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 40px;
+            padding-top: 60px;
+            padding-left: 60px;
+            padding-right: 60px;
+            border-top: 10px solid #F6AD55;
+        }
+        .content-left {
+            grid-column: 1 / 7;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            color: #F6AD55;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .accent-text {
+            color: #ED8936;
+            font-weight: 600;
+        }
+        .body-text {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #E2E8F0;
+        }
+        .content-right {
+            grid-column: 7 / 13;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .hurdle-card {
+            background-color: #2D3748;
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-left: 5px solid #ED8936;
+        }
+        .hurdle-icon {
+            font-size: 32px;
+            color: #F6AD55;
+            width: 50px;
+            text-align: center;
+        }
+        .hurdle-text {
+            font-size: 18px;
+            line-height: 1.4;
+            font-weight: 600;
+            color: #F6AD55;
+        }
+        .hurdle-text span {
+            display: block;
+            font-size: 16px;
+            font-weight: 400;
+            color: #E2E8F0;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-left">
+            <h1>The Strategic Hurdle: <span class="accent-text">From Insight to Action</span></h1>
+            <div class="body-text">
+                The biggest hurdle companies face isn't a lack of data—it's the lack of operational agility to act on it. Insights often stay trapped in reports rather than being integrated into real-time customer-facing workflows.
+            </div>
+        </div>
+        
+        <div class="content-right">
+            <div class="hurdle-card">
+                <div class="hurdle-icon"><i class="fas fa-running"></i></div>
+                <div class="hurdle-text">The Challenge<span>Most companies lack the operational agility to act on data in real-time.</span></div>
+            </div>
+            <div class="hurdle-card">
+                <div class="hurdle-icon"><i class="fas fa-unlink"></i></div>
+                <div class="hurdle-text">The Gap<span>Insights stay trapped in reports instead of customer-facing workflows.</span></div>
+            </div>
+            <div class="hurdle-card">
+                <div class="hurdle-icon"><i class="fas fa-project-diagram"></i></div>
+                <div class="hurdle-text">The Solution<span>Automating the bridge between predictive models and success platforms.</span></div>
+            </div>
+            <div class="hurdle-card">
+                <div class="hurdle-icon"><i class="fas fa-sync"></i></div>
+                <div class="hurdle-text">The Goal<span>Turning static analysis into a dynamic, living retention engine.</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

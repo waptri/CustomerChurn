@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 40px;
+            padding-top: 60px;
+            padding-left: 60px;
+            padding-right: 60px;
+            border-top: 10px solid #F6AD55;
+        }
+        .content-left {
+            grid-column: 1 / 6;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            color: #F6AD55;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .accent-text {
+            color: #ED8936;
+            font-weight: 600;
+        }
+        .strategy-box {
+            background-color: #ED8936;
+            color: #1A202C;
+            padding: 25px;
+            font-weight: 700;
+            font-size: 24px;
+            text-transform: uppercase;
+            margin-top: 20px;
+        }
+        .content-right {
+            grid-column: 6 / 13;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .mechanism-card {
+            background-color: #2D3748;
+            padding: 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            border-left: 5px solid #F6AD55;
+        }
+        .card-icon {
+            font-size: 32px;
+            color: #F6AD55;
+            width: 50px;
+            text-align: center;
+            padding-top: 5px;
+        }
+        .card-text {
+            font-size: 18px;
+            line-height: 1.4;
+            font-weight: 600;
+            color: #F6AD55;
+        }
+        .card-text span {
+            display: block;
+            font-size: 16px;
+            font-weight: 400;
+            color: #E2E8F0;
+            margin-top: 8px;
+        }
+        .outcome-banner {
+            margin-top: auto;
+            background-color: #2D3748;
+            padding: 20px;
+            text-align: center;
+            border-top: 2px solid #ED8936;
+        }
+        .outcome-banner p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            color: #ED8936;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-left">
+            <h1>The Creative Recommendation: <span class="accent-text">The "Proactive Success" Engine</span></h1>
+            <div class="strategy-box">
+                Strategy: Risk-Triggered Outreach System
+            </div>
+            <div style="font-size: 18px; line-height: 1.6; margin-top: 10px;">
+                Moving beyond reactive retention to build a culture of proactive customer success that addresses friction before it leads to churn.
+            </div>
+        </div>
+        
+        <div class="content-right">
+            <div class="mechanism-card">
+                <div class="card-icon"><i class="fas fa-cogs"></i></div>
+                <div class="card-text">The Mechanism<span>When the model identifies a high-risk score, it automatically triggers a personalized "Success Check-in."</span></div>
+            </div>
+            <div class="mechanism-card">
+                <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <div class="card-text">The Value<span>Addressing issues like support call fatigue or payment friction before the customer decides to leave.</span></div>
+            </div>
+            <div class="mechanism-card">
+                <div class="card-icon"><i class="fas fa-gem"></i></div>
+                <div class="card-text">The Outcome<span>Transforming customer service from a cost center into a revenue-protection powerhouse.</span></div>
+            </div>
+            
+            <div class="outcome-banner">
+                <p>Turning Data Insights into Actionable Revenue Protection</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

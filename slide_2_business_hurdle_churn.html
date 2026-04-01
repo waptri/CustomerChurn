@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #1A202C; 
+            font-family: 'Inter', sans-serif;
+            color: #E2E8F0;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 40px;
+            padding-top: 60px;
+            padding-left: 60px;
+            padding-right: 60px;
+            border-top: 10px solid #F6AD55;
+        }
+        .content-left {
+            grid-column: 1 / 7;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            color: #F6AD55;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .accent-text {
+            color: #ED8936;
+            font-weight: 600;
+        }
+        .body-text {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #E2E8F0;
+        }
+        .content-right {
+            grid-column: 7 / 13;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .key-point {
+            background-color: #2D3748;
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-left: 5px solid #ED8936;
+        }
+        .point-icon {
+            font-size: 32px;
+            color: #F6AD55;
+            width: 50px;
+            text-align: center;
+        }
+        .point-text {
+            font-size: 18px;
+            line-height: 1.4;
+            font-weight: 600;
+            color: #F6AD55;
+        }
+        .point-text span {
+            display: block;
+            font-size: 16px;
+            font-weight: 400;
+            color: #E2E8F0;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-left">
+            <h1>The Business Hurdle: <span class="accent-text">The Silent Revenue Killer</span></h1>
+            <div class="body-text">
+                Churn is not just a metric; it's a leak in your business engine. High customer turnover erodes profitability and increases acquisition costs, making every lost customer a wasted investment.
+            </div>
+        </div>
+        
+        <div class="content-right">
+            <div class="key-point">
+                <div class="point-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <div class="point-text">The Problem<span>High customer turnover (56.7%) erodes profitability and increases acquisition costs.</span></div>
+            </div>
+            <div class="key-point">
+                <div class="point-icon"><i class="fas fa-chart-line"></i></div>
+                <div class="point-text">The Impact<span>Every lost customer represents a wasted investment in marketing and onboarding.</span></div>
+            </div>
+            <div class="key-point">
+                <div class="point-icon"><i class="fas fa-bullseye"></i></div>
+                <div class="point-text">The Goal<span>Move from reactive firefighting to proactive retention using data-driven insights.</span></div>
+            </div>
+            <div class="key-point">
+                <div class="point-icon"><i class="fas fa-eye"></i></div>
+                <div class="point-text">The Vision<span>Transform raw customer behavior data into a predictive shield against churn.</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

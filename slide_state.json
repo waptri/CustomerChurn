@@ -1,0 +1,108 @@
+{
+  "project_info": {
+    "title": "Cover Page",
+    "created": 1775054113.1955578,
+    "last_updated": 1775054159.7685487,
+    "total_slides": 8
+  },
+  "slides": [
+    {
+      "id": "slide_1_cover_churn",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_2_business_hurdle_churn",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_3_data_diagnosis_churn",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_4_churn_landscape_churn",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_5_predictive_power_churn",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_6_strategic_hurdle_churn",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_7_creative_recommendation_churn",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "slide_8_conclusion_churn",
+      "state": "edited",
+      "pageNum": 8
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_1_cover_churn",
+      "title": "Cover Page",
+      "summary": "Title, subtitle, and presenter information.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_2_business_hurdle_churn",
+      "title": "The Business Hurdle",
+      "summary": "The silent revenue killer: churn.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_3_data_diagnosis_churn",
+      "title": "Data-Driven Diagnosis",
+      "summary": "Uncovering the \"why\" behind the exit.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_4_churn_landscape_churn",
+      "title": "The Churn Landscape",
+      "summary": "Visualizing the risk.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_5_predictive_power_churn",
+      "title": "Predictive Power",
+      "summary": "Anticipating the exit before it happens.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_6_strategic_hurdle_churn",
+      "title": "The Strategic Hurdle",
+      "summary": "Why retention strategies often fail.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_7_creative_recommendation_churn",
+      "title": "The Creative Recommendation",
+      "summary": "The \"Proactive Success\" engine.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_8_conclusion_churn",
+      "title": "Conclusion & Next Steps",
+      "summary": "Safeguarding the future with data.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}
